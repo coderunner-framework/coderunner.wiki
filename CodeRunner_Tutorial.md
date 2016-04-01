@@ -38,7 +38,7 @@ have a unique id. In general, you can't copy runs from one root folder
 into another root folder. We're going to call this folder 'simulations',
 but it can be called anything.
 
-    $ mkdir simulations\
+    $ mkdir simulations
     $ cd simulations
 
 Now we need to set up the root folder. We do this by issuing the status
