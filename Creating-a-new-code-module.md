@@ -98,11 +98,11 @@ We need to add basic configuration for gryfxcrmod.
 
 Edit lib/gryfxcrmod/gryfx.rb so that it looks like this:
 
-`
-class CodeRunner
-  #  This is a customised subclass of the CodeRunner::Run  class which allows CodeRunner to run and analyse the gyrofluid GPU turbulent transport solver Gryfx.
-  #
-  #  It  generates the Gryfx input file, and both analyses the results and allows easy plotting of them. 
+
+    class CodeRunner
+      #  This is a customised subclass of the CodeRunner::Run  class which allows CodeRunner to run and analyse the gyrofluid GPU turbulent transport solver Gryfx.
+      #
+      #  It  generates the Gryfx input file, and both analyses the results and allows easy plotting of them. 
   class Gryfx < Run::FortranNamelistC
     #include CodeRunner::SYSTEM_MODULE
 
