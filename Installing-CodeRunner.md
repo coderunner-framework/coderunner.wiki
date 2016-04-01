@@ -125,7 +125,7 @@ To get CodeRunner to work, one (as before) needs to achieve four things:
 2.  The NetCDF, GSL, libyaml and gnu readline *shared* libraries (there
     are still systems where they only make the static ones available),
     *and* their development header files.
-3.  Ruby v 1.9.1 or higher installed (1.9.3 reccommended)
+3.  Ruby v 1.9.1 or higher installed (2.x reccommended)
 4.  The coderunner ruby package and its dependencies installed
 
 We provide a bundle that contains enough to guarantee achieving steps
@@ -136,14 +136,14 @@ systems as possible.
 
 In a clean folder, type
 
-    svn co `[`https://svn.code.sf.net/p/coderunner/svn/installer_new](https://svn.code.sf.net/p/coderunner/svn/installer_new)
+    svn co https://svn.code.sf.net/p/coderunner/svn/installer_new
 
 ### Step 1: Configuring your system
 
 If you are very lucky, your system will be listed in
 installer\_new/systems, in which case you type
 
-    $ source installer_new/systems/`<mysystem>`.sh
+    $ source installer_new/systems/<mysystem>.sh
 
 and you are away! If you are not quite so lucky, instructions for
 configuring your system will be on this older page: [Configuring Your
@@ -160,7 +160,7 @@ Make a folder to install everything in:
 
 Now add these lines to your \~/.bashrc file:
 
-    export PATH=$HOME/location/of/my_folder/bin:$PATH\
+    export PATH=$HOME/location/of/my_folder/bin:$PATH
     export CODE_RUNNER_SYSTEM=<mysystem>
 
 Now load them
@@ -277,8 +277,7 @@ GNU readline and GNU ncurses installed on your computer. This is a rare
 occurrence, and only happens on non-standard systems. Install these
 packages then reinstall Ruby).
 
-Now why not have a look at the [CodeRunner
-Tutorial](CodeRunner Tutorial "wikilink")
+Now why not have a look at the [CodeRunner Tutorial](CodeRunner Tutorial "wikilink")
 
 Updating CodeRunner
 -------------------
@@ -314,7 +313,7 @@ Making Films
 ------------
 
 If you wish to make films, you will also need to install
-[ffmpeg](http://ffmpeg.org/). This should be easily installable using
+[avconv](https://libav.org/avconv.html). This should be easily installable using
 any Linux package manager. On Mac OS X, it can be installed using
 Macports.
 
