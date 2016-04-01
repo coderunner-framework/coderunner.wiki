@@ -290,7 +290,9 @@ greatest:
 Visualisation Packages
 ----------------------
 
-Currently the only visualisation package that is supported by CodeRunner
+## Gnuplot
+
+Currently the only visualisation package that is *directly* supported by CodeRunner
 is [Gnuplot](http://www.gnuplot.info/). (Though more will come). In
 order to plot graphs it is therefore necessary to install it. However,
 there are certain caveats:
@@ -308,6 +310,10 @@ there are certain caveats:
 -   On some Linux distributions, the version installed with the package
     manager sometimes does not support pdf formats. If you have issues
     with pdfs, install the development version 4.5 from source.
+
+## VTK/Paraview
+
+CodeRunner can output any graph as a VTK file (old format) for use in VTK/Paraview. See the gem graphkit-vtk.
 
 Making Films
 ------------
