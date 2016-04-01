@@ -7,7 +7,7 @@ this will one day be turned into a proper set of instructions!
     $ sudo gem install jeweler\
     $ jeweler gryfxcrmod\
     $ cd gryfxcrmod\
-    $ git remote add set-url origin git@github.com:edmundhighcock/gryfxcrmod.git
+    $ git remote add set-url origin git@github.com:coderunner-framework/gryfxcrmod.git
 
 Create gryfxcrmod on github.
 
