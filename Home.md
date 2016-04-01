@@ -69,17 +69,8 @@ Quick Reference
 
 [Creating a new code module] - How to add support for a code that CodeRunner currently does not support.
 
-Credits
--------
-
-CodeRunner is currently being developed by Edmund Highcock (University of Oxford).
-
 If you would like to get involved please go to the [sourceforge home page].
 
-MediaWiki Help
---------------
-
-Consult the \[<http://meta.wiki>
 
   [Installing CodeRunner]: Installing_CodeRunner "wikilink"
   [CodeRunner Tutorial]: CodeRunner_Tutorial "wikilink"
@@ -91,6 +82,3 @@ Consult the \[<http://meta.wiki>
   [Creating a new code module]: Creating_a_new_code_module "wikilink"
   [sourceforge home page]: http://sourceforge.net/projects/coderunner/
 
-pandoc 1.17.0.3
-
-© 2013–2015 John MacFarlane
