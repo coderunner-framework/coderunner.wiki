@@ -24,7 +24,7 @@ or
 
 ## Available options
 
-The full list of available options and defaults is (see coderunner/config.rb in case this is out of date): 
+The full list of available options and defaults is (see [coderunner/config.rb](http://github.com/coderunner-framework/coderunner/blob/master/lib/coderunner/config.rb) in case this is out of date): 
 
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
   GLOBAL_OPTIONS = {
@@ -38,7 +38,7 @@ The full list of available options and defaults is (see coderunner/config.rb in 
 
 ##Configuring Interactive Mode
 
-The default configuration for CodeRunner interactive mode is in [this file](http://github.com/coderunner-framework/coderunner/blob/master/lib/coderunner/interactive_config.rb). You can add additional configuration (or change things like the prompt) by creating and adding code to the file `~/.coderunner/interactive_config.rb`
+The default configuration for CodeRunner interactive mode is in [/coderunner/interactive_config.rb](http://github.com/coderunner-framework/coderunner/blob/master/lib/coderunner/interactive_config.rb). You can add additional configuration (or change things like the prompt) by creating and adding code to the file `~/.coderunner/interactive_config.rb`
 
 
 
