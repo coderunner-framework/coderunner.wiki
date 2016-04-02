@@ -55,7 +55,7 @@ Quick Reference
 
 [CodeRunner Command Line Manual]
 
-[CodeRunner Configuration]
+[[CodeRunner Configuration]]
 
 ### Learning about CodeRunner
 
