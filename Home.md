@@ -71,7 +71,7 @@ Quick Reference
 
 [[Creating a new code module]] - How to add support for a code that CodeRunner currently does not support.
 
-If you would like to get involved please go to the [sourceforge home page].
+If you would like to get involved feel free to fork, make your changes and submit a pull request.
 
 
   [Installing CodeRunner]: Installing_CodeRunner "wikilink"
