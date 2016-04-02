@@ -1,0 +1,1 @@
+For the most up to date information on installing CodeRunner, refer to the GitHub repository [README](https://github.com/coderunner-framework/coderunner/blob/master/README.md).
