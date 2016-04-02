@@ -16,4 +16,25 @@ CodeRunner::GLOBAL_OPTIONS={}
 
 A minimal `CODE_RUNNER_OPTIONS` is '{}'.
 
+## Setting an option
+
+If you are on a high performance computer, you will typically want to get CodeRunner to use the appropriate system configuration module (e.g. which batch launcher to use, etc). You will therefore want to set the `:system` global option. You can do this in 3 ways.
+
+Either edit `~/.coderunner/config.rb`
+
+~~~~~~~~~~~~~~~~~~~
+CodeRunner::GLOBAL_OPTIONS={system: "archer"}
+~~~~~~~~~~~~~~~~~~~
+
+or 
+
+    export CODE_RUNNER_OPTIONS='{system: "archer"}'
+
+or
+    export CODE_RUNNER_SYSTEM=archer
+
+
+
+ 
+
 
