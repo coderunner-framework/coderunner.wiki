@@ -15,7 +15,7 @@ Here we show how to set an example option: `:system`. If you are on a high perfo
 Either edit `~/.coderunner/config.rb`
 
 ~~~~~~~~~~~~~~~~~~~
-CodeRunner::GLOBAL_OPTIONS={system: "archer"}
+CodeRunner::GLOBAL_OPTIONS[:system] = "archer"
 ~~~~~~~~~~~~~~~~~~~
 
 or 
