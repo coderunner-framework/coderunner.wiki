@@ -49,27 +49,27 @@ Quick Reference
 
 ### Using CodeRunner
 
-[Installing CodeRunner]
+[[Installing CodeRunner]]
 
-[CodeRunner Tutorial] - Quickly get to grips with CodeRunner basics.
+[[CodeRunner Tutorial]] - Quickly get to grips with CodeRunner basics.
 
-[CodeRunner Command Line Manual]
+[[CodeRunner Command Line Manual]]
 
 [[CodeRunner Configuration]]
 
 ### Learning about CodeRunner
 
-[Understanding the CodeRunner Framework] - Learn more about the way that CodeRunner works.
+[[Understanding the CodeRunner Framework]] - Learn more about the way that CodeRunner works.
 
-[API (rdoc) Documentation] - Source code documentation.
+[[API (rdoc) Documentation]] - Source code documentation.
 
-[Glossary] - A dictionary of CodeRunner jargon.
+[[Glossary]] - A dictionary of CodeRunner jargon.
 
 ### Developing CodeRunner
 
-[Creating a new system module] - How to add support for a system that CodeRunner currently does not support.
+[[Creating a new system module]] - How to add support for a system that CodeRunner currently does not support.
 
-[Creating a new code module] - How to add support for a code that CodeRunner currently does not support.
+[[Creating a new code module]] - How to add support for a code that CodeRunner currently does not support.
 
 If you would like to get involved please go to the [sourceforge home page].
 
