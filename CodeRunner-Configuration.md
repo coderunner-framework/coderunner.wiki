@@ -36,6 +36,10 @@ The full list of available options and defaults is (see coderunner/config.rb in 
   }
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
+##Configuring Interactive Mode
+
+The default configuration for CodeRunner interactive mode is in the file [lib/coderunner/interactive_config.rb]. You can add additional configuration (or change things like the prompt) by creating and adding code to the file `~/.coderunner/interactive_config.rb`
+
 
 
  
