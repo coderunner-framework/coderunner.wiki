@@ -55,6 +55,8 @@ Quick Reference
 
 [CodeRunner Command Line Manual]
 
+[CodeRunner Configuration]
+
 ### Learning about CodeRunner
 
 [Understanding the CodeRunner Framework] - Learn more about the way that CodeRunner works.
